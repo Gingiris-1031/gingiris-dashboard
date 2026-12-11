@@ -97,12 +97,13 @@
   <ul class="posts"><li><span class="pi">148</span><span class="pt">In 2024 my startup was burning 2 million RMB</span><span class="pm">2026-12-06 10:11 · 赞 2 / 藏 0 / 回 2</span></li><li><span class="pi">111</span><span class="pt">I once replayed the opening of an ACE Music </span><span class="pm">2026-12-06 02:51 · 赞 2 / 藏 0 / 回 0</span></li><li><span class="pi">65</span><span class="pt">GitHub Trending doesn't reward size. It rewa</span><span class="pm">2026-12-06 14:51 · 赞 1 / 藏 0 / 回 0</span></li></ul>
 </section>
 
-<div class="wide">
 <section>
   <h2>小红书 生姜Iris</h2>
   <div class="meta">粉丝 3,840 · 关注 1,005</div>
-  <div class="empty">单篇浏览与收藏取不到：TikHub 没有笔记列表端点，要给创作后台加一层抓取才能进这张表。</div>
+  <div class="grid" style="margin-top:16px;grid-template-columns:repeat(5,1fr)"><div class="stat"><div class="sl">有数据的笔记</div><div class="sv">456</div><div class="ss">含历史全部</div></div><div class="stat"><div class="sl">观看中位</div><div class="sv">245.5</div><div class="ss">每篇</div></div><div class="stat"><div class="sl">收藏中位</div><div class="sv">3</div><div class="ss"></div></div><div class="stat"><div class="sl">收藏率中位</div><div class="sv">1.1%</div><div class="ss">藏 / 观看</div></div><div class="stat"><div class="sl">破千观看</div><div class="sv">54</div><div class="ss">占 12%</div></div></div><ul class="posts"><li><span class="pi">76,200</span><span class="pt">自从妈妈知道我去了字节…</span><span class="pm">2025-01-22 12:06 · 藏 49 · 费率 0.1% · 赞 625 · 回 173</span></li><li><span class="pi">18,600</span><span class="pt">开始学习星宿关系！开始相信冥冥之中</span><span class="pm">2024-11-21 01:15 · 藏 54 · 费率 0.3% · 赞 326 · 回 129</span></li><li><span class="pi">17,100</span><span class="pt">字节正式Landing Day 1，说说感受</span><span class="pm">2024-11-14 00:04 · 藏 67 · 费率 0.4% · 赞 151 · 回 41</span></li><li><span class="pi">14,700</span><span class="pt">月burn200万后，我去字节上了半年</span><span class="pm">2026-11-24 18:34 · 藏 379 · 费率 2.6% · 赞 543 · 回 29</span></li><li><span class="pi">12,200</span><span class="pt">武当山清修，《道德经》是教人管理的书1</span><span class="pm">2024-10-05 19:17 · 藏 323 · 费率 2.6% · 赞 325 · 回 3</span></li><li><span class="pi">7,933</span><span class="pt">迷途之子太太太好看了！！</span><span class="pm">2025-01-14 00:20 · 藏 27 · 费率 0.3% · 赞 249 · 回 54</span></li></ul><div class="cn">观看 / 评论 / 点赞 / 收藏 / 分享来自创作后台笔记列表，抓取时间 2026-12-11 22:06</div>
 </section>
+
+<div class="wide">
 <section>
   <h2>Threads yipei_iris</h2>
   <div class="meta">粉丝 5</div>
@@ -112,9 +113,13 @@
     <div class="stat"><div class="sl">回复</div><div class="sv">0</div><div class="ss"></div></div>
   </div>
 </section>
+<section>
+  <h2>LinkedIn</h2>
+  <div class="meta">yipei-wei-550825105</div>
+  <div class="empty">没有任何可用数字：公开页只显示「3K followers」这种千位精度，Buffer 也不回传指标。要不要接，得看你想不想为它单开一条抓取。</div>
+</section>
 </div>
 
-<div class="wide">
 <section>
   <h2>公众号 Gingiris</h2>
   <div class="meta">累计关注 1,266 · 七天前 1,216</div>
@@ -125,11 +130,6 @@
   </div>
   <div class="empty">阅读数取不到：微信 datacube/getarticlesummary 已下线（47009）。</div>
 </section>
-<section>
-  <h2>LinkedIn</h2>
-  <div class="meta">yipei-wei-550825105</div>
-  <div class="empty">没有任何可用数字：公开页只显示「3K followers」这种千位精度，Buffer 也不回传指标。要不要接，得看你想不想为它单开一条抓取。</div>
-</section>
 </div>
 
 <div class="gaps">
@@ -138,8 +138,8 @@
 </div>
 
 <footer>
-  数据来源：X API v2（两个号，原创帖与 public_metrics）· TikHub（小红书用户、Threads 用户与帖子）· 微信 datacube（累计关注 / 新增 / 取关）· 本地 history.csv 累计 5 天。<br>
+  数据来源：X API v2（两个号，原创帖与 public_metrics）· TikHub（小红书用户、Threads 用户与帖子）· 微信 datacube（累计关注 / 新增 / 取关）· 小红书创作后台（单篇观看 / 评论 / 点赞 / 收藏 / 分享）· 本地 history.csv 累计 5 天。<br>
   「—」表示拿不到，不是 0。0 表示发了没人看，两者在这张表里不混用。<br>
-  生成脚本：<code>tools/gather.py</code> → <code>data/latest.json</code> → <code>tools/render.py</code>
+  生成脚本：<code>tools/gather.py</code> → <code>data/latest.json</code> → <code>tools/render.py</code>；单篇数据 <code>tools/gather_xhs_notes.py</code> → <code>data/xhs-notes.json</code>
 </footer>
 </div></body></html>
